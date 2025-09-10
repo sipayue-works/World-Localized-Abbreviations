@@ -1,0 +1,49 @@
+中文汉字东方风格数学记
+	1.	强调标记的字符是“大写字母”，它们只能位于短语/术语的末尾或每个字符的下方
+	2.	粗体字符可以表示特殊功能
+	3.	特殊括号用于变量的函数（例如f（x）变成【x】）
+	4.	对于小写字母，序变量可能是小下划线数字，大写字母将强调标记数字
+	5.	顺序过程变量可以用圆圈数字或带长上线的括号表示，尽管标准中文数字也可以用同样的方式表示
+	1.	一些变量，特别是那些不太灵活和更刚性的变量，可能特别或完全被角括号或线包围。这可以包括严格定义的函数和顺序过程变量。
+	2.	出于其他目的，字母数字也可以用其他形状括起来
+	6.	极限、模和三角函数用普通汉字表示（最多一个或两个）。
+	7.	所有可以用字符表示的术语和变量都应该是。
+	8.	出于美学和语义的目的，运算符和非显式字母等普通数学符号可能会保持不变或略有变化。
+
+东式函数例如：
+	1.	微积分
+	1.	Lim→限
+	2.	Mod→模
+	3.	周期函数和三角法
+	1.	Sin→正
+	2.	Cos→余
+	3.	Tan→切
+	4.	Sec→割
+	5.	Cotan→余切
+	6.	Cosec→余割
+	7.	Cas→正余
+	8.	Cis↔余弦虚数正弦→余虚正
+	4.	双曲函数
+	1.	Sinh↔双曲正弦→双正
+	2.	cosh↔双曲余弦→双余
+	5.	Log→对数、对
+	6.	Ln→自然对数、然〻
+变量例子：
+	1.	N→号̣→冂̣，n→号→冂
+	2.	e↔指数→指⇔旨
+	3.	C↔常̣数→常̣，c→常
+	4.	C↔互̣补→互̣〻→互̣
+	5.	i↔虚数单位→虚
+
+Chinese math notation invention
+	1.	Emphasis marked characters are “capitals”, they can either be only at the end of a phrase/term or underneath each character
+	2.	Bold characters can represent special functions
+	3.	Special brackets are for functions of a variable (eg f(x) becomes 【x】)
+	4.	Ordinal variables may be small underlined numerals for lower case and will be emphasis marked numerals for upper case
+	5.	Sequential process variables could be represented by encircled numbers or parenthesis with long overline, although standard Chinese numerals could work just the same
+	1.	Some variables, especially those that are less flexible and are more rigid, may be particularly or fully surrounded by angular brackets or lines. This can include rigidly defined functions and sequential process variables.
+	2.	Alphanumerics can also be enclosed in other shapes for other purposes
+	6.	Limit, modulo, and trigonometric functions are represented by plain Chinese characters (one or two max)
+	7.	All terms and variables that can be expressed in characters, should be.
+	8.	Ordinary mathematical symbols such as operators and those that are not explicitly letters will likely remain the same or be slightly varied for aesthetic and semantic purposes. 
+￼
